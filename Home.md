@@ -16,8 +16,8 @@
 2.	Show the example data (30 restaurants) as a collection on the home page
 3.      Display a detailed description when the user clicks on a particular restaurant 
 4.      Display nearby Restaurant List based on their location
-5.      View the listed Restaurants on the map as pins
-6.      Show the homepage and Facebook page URL of the selected restaurant 
+5.      Show homepage and Facebook page URL of the selected restaurant
+6.      View the listed Restaurants on the map as pins
 7.      Pop-up for administrator login
 8.      Create administrator UI for adding, deleting and updating restaurants
 9.	Provide functionality to identify the restaurants by cuisine
@@ -29,13 +29,12 @@
 
 ### Back End Major Tasks:
 
-11.	Create a database for the example data
-12.     Add extensions for the spatial data (Preferably MySQL) 
-13.     Simple authentication for the administrator once they login
-14.     REST APIs to add,update,delete restaurants in database based on modifications made by the administrator   
-15.	REST API to retrieve restaurants from the database based on the user's search
-16.	REST API to filter restaurants based on cuisine and working hours
-17.     Display the restaurants on the map
+11.	Create a database for storing restaurants along with the spatial information 
+12.     Simple authentication for the administrator once they login
+13.     REST APIs to add,update,delete restaurants in database based on modifications made by the administrator   
+14.	REST API to retrieve restaurants from the database based on the user's search
+15.	REST API to filter restaurants based on cuisine and working hours
+16.     Create map for displaying restaurants
 	
 **MLV:** I think this section needs a little more work. What REST APIs will you need? Look at the other teams plan for inspiration 😄 
 
@@ -50,17 +49,18 @@
   
 ## SCHEDULE-
 
-1. UI Development- 2 weeks
+1. UI Development(Basic functionality):(2-3) weeks
   *  Home page that has a restaurant collection
   *  List of restaurants(overview)
   *  Detailed description of each restaurant
   *  Map view of the restaurants 
-  *  Administrator UI 
- 
-2. Creating database for the example data along with spatial information - 1 ½ week (alongside 1)
-3. 
-4. Integrating front end and backend - 2 week
-5. Locating Restaurants on map - 2 ½ weeks
+2. Administrator UI :(2 weeks) 
+  *  login popup
+  *  Simple authentication
+  *  Adding,updating,deleting restaurants from database
+3. Creating database for the restaurants along with spatial information - 1 ½ week (alongside 1)
+4. Creating Map view - 1 week
+5. Integrating front end and back end (simultaneously with the above tasks)
 6. Additional Tasks to complete	- (2-3) weeks
  
 **MLV:** Will everything happen in serial or will you do some work in parallel? Can you please provide a little more details? What will you start with? What part of the UI?
