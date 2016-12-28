@@ -57,7 +57,7 @@
   *  Map view of the restaurants 
   *  Administrator UI 
  
-2. Creating database for the example data (CRUD operations) - 1 ½ week (alongside 1)
+2. Creating database for the example data along with spatial information - 1 ½ week (alongside 1)
 3. 
 4. Integrating front end and backend - 2 week
 5. Locating Restaurants on map - 2 ½ weeks
