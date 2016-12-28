@@ -34,7 +34,7 @@
 13.     REST APIs to add,update,delete restaurants in database based on modifications made by the administrator   
 14.	REST API to retrieve restaurants from the database based on the user's search
 15.	REST API to filter restaurants based on cuisine and working hours
-16.     Create map for displaying restaurants
+
 	
 **MLV:** I think this section needs a little more work. What REST APIs will you need? Look at the other teams plan for inspiration 😄 
 
@@ -54,13 +54,20 @@
   *  List of restaurants(overview)
   *  Detailed description of each restaurant
   *  Map view of the restaurants 
-2. Administrator UI :(2 weeks) 
+
+2. Creating database for the restaurants along with spatial information - 1 ½ week (alongside 1)
+
+3. Administrator UI :(2 weeks) 
   *  login popup
   *  Simple authentication
   *  Adding,updating,deleting restaurants from database
-3. Creating database for the restaurants along with spatial information - 1 ½ week (alongside 1)
-4. Creating Map view - 1 week
+
+4. Display the restaurant list - 1 ½ week (alongside 3)
+  * Based on the user's search
+  * Filter the restaurants based on their working hours
+ 
 5. Integrating front end and back end (simultaneously with the above tasks)
+
 6. Additional Tasks to complete	- (2-3) weeks
  
 **MLV:** Will everything happen in serial or will you do some work in parallel? Can you please provide a little more details? What will you start with? What part of the UI?
