@@ -49,7 +49,7 @@
   
 ## SCHEDULE-
 
-1. UI Development(Basic functionality):(2-3) weeks
+1. UI Development (Basic functionality)- (2-3) weeks
   *  Home page that has a restaurant collection
   *  List of restaurants(overview)
   *  Detailed description of each restaurant
@@ -58,13 +58,13 @@
 2. Creating database for the restaurants along with spatial information - 1 ½ week (alongside 1)
 
 3. Administrator UI :(2 weeks) 
-  *  login popup
+  *  Login popup
   *  Simple authentication
   *  Adding,updating,deleting restaurants from database
 
 4. Display the restaurant list - 1 ½ week (alongside 3)
   * Based on the user's search
-  * Filter the restaurants based on their working hours
+  * Filter the restaurants based on the cuisine and working hours
  
 5. Integrating front end and back end (simultaneously with the above tasks)
 
