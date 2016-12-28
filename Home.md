@@ -18,7 +18,7 @@
 4.      Display nearby Restaurant List based on their location
 5.      Show homepage and Facebook page URL of the selected restaurant
 6.      View the listed Restaurants on the map as pins
-7.      Pop-up for administrator login
+7.      Pop-up for administrator sign up and login
 8.      Create administrator UI for adding, deleting and updating restaurants
 9.	Provide functionality to identify the restaurants by cuisine
 10.	Filter the restaurants based on their working hours 
@@ -30,10 +30,11 @@
 ### Back End Major Tasks:
 
 11.	Create a database for storing restaurants along with the spatial information 
-12.     Simple authentication for the administrator once they login
-13.     REST APIs to add,update,delete restaurants in database based on modifications made by the administrator   
-14.	REST API to retrieve restaurants from the database based on the user's search
-15.	REST API to filter restaurants based on cuisine and working hours
+12.     Administrators are added to the database after their successful sign up
+13.     Simple authentication (by entering username and password) of the administrator once they login
+14.     REST APIs to add,update,delete restaurants in database based on modifications made by the administrator   
+15.	REST API to retrieve restaurants from the database based on the user's search
+16.	REST API to filter restaurants based on cuisine and working hours
 
 	
 **MLV:** I think this section needs a little more work. What REST APIs will you need? Look at the other teams plan for inspiration 😄 
@@ -55,14 +56,14 @@
   *  Detailed description of each restaurant
   *  Map view of the restaurants 
 
-2. Creating database for the restaurants along with spatial information - 1 ½ week (alongside 1)
+2. Creating database for the restaurants along with spatial information - (simultaneously along with 1)
 
-3. Administrator UI :(2 weeks) 
-  *  Login popup
-  *  Simple authentication
-  *  Adding,updating,deleting restaurants from database
+3. Administrator's profile - (2 weeks) 
+  *  Login popup- front end
+  *  Simple authentication- back end
+  *  Adding,updating,deleting restaurants from database- back end
 
-4. Display the restaurant list - 1 ½ week (alongside 3)
+4. Display the restaurant list - (2 weeks)
   * Based on the user's search
   * Filter the restaurants based on the cuisine and working hours
  
